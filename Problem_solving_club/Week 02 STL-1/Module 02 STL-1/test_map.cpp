@@ -11,6 +11,7 @@ int main()
     mp[8] = 22;
     mp[17] = 7;
     mp[5] = 9;
+
     // cout << mp[10] << '\n';s
     // cout << mp[2] << '\n';
     // for(auto [key,value]:mp)
@@ -67,4 +68,3 @@ int main()
     cout << it->first << " " << it->second << "\n";
     return 0;
 }
-
