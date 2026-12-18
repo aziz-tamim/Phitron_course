@@ -27,3 +27,6 @@ python-dotenv
 # ML Utilities
 numpy
 scikit-learn
+
+# Local Embedding 
+sentence-transformers
