@@ -11,7 +11,6 @@ documents = [
     "Python is awesome for data science and machine learning",
     "I enjoy hiking in the mountains during summer"
 ]
-
 query = "I like python"
 
 doc_vector = embedding.embed_documents(documents)
