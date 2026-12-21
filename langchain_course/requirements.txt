@@ -30,3 +30,6 @@ scikit-learn
 
 # Local Embedding 
 sentence-transformers
+
+# streamlit
+streamlit
