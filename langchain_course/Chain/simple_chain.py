@@ -4,7 +4,6 @@ from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
 load_dotenv()
-start a website as a service on InstaWP
 prompt = PromptTemplate(
     template = """
     You are an AI Tutor.
